@@ -11,7 +11,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/config.png" width="720" alt="Ma config : macOS, AeroSpace (tiling), sketchybar, Ghostty + Hack Nerd Font, zsh + oh-my-zsh + powerlevel10k, Neovim et VS Code, Tailscale et Mullvad, VM auto-hébergée sous Docker">
+  <a href="https://github.com/0xabde1/config"><img src="assets/config.png" width="720" alt="Ma config : macOS, AeroSpace (tiling), sketchybar, Ghostty + Hack Nerd Font, zsh + oh-my-zsh + powerlevel10k, Neovim et VS Code, Tailscale et Mullvad, VM auto-hébergée sous Docker"></a>
 </div>
 
 <br>
