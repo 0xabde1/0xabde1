@@ -17,6 +17,10 @@
 <br>
 
 <div align="center">
+  <a href="https://github.com/0xabde1/MacLock"><img src="assets/card-MacLock.png" width="720" alt="MacLock — un i3lock pour macOS : verrou d'écran sobre et sûr"></a>
+</div>
+
+<div align="center">
   <a href="https://github.com/0xabde1/video2transcript"><img src="assets/card-video2transcript.png" width="720" alt="video2transcript — de la vidéo d'un cours à sa transcription, en local"></a>
 </div>
 
